@@ -4,6 +4,8 @@
 A lightweight U-Net for single-image dehazing, combining depthwise-separable convolutional blocks with bottleneck channel-spatial dual attention, achieving 25.23 dB PSNR and 0.9056 SSIM with 1.08M parameters.
 </p>
 
+<img src="https://github.com/hamaylzahid/Lightweight_Dual_Attention_U_Net_Single_Image_Dehazing/blob/main/Dehazing_UNet_3D.png"  alt="License: UNET">
+
 <p align="center">
 <em>Research Project | Computer Vision | Image Restoration</em>
 </p>
