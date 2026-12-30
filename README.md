@@ -39,7 +39,12 @@ Evaluated on 1,000 held-out test pairs at 256x256 resolution, the model reaches 
 | Throughput | 158.42 FPS |
 | Parameters | 1,082,629 (1.08M) |
 | FP32 size | 4.13 MB |
+ # Best Case Results
 
+ <img src="https://github.com/hamaylzahid/Lightweight_Dual_Attention_U_Net_Single_Image_Dehazing/blob/main/results/best_psnr_01.png">
+  <img src="https://github.com/hamaylzahid/Lightweight_Dual_Attention_U_Net_Single_Image_Dehazing/blob/main/results/best_psnr_02.png">
+   <img src="https://github.com/hamaylzahid/Lightweight_Dual_Attention_U_Net_Single_Image_Dehazing/blob/main/results/best_psnr_03.png">
+ 
 ---
 
 <h2 align="center">Motivation<br></h2>
